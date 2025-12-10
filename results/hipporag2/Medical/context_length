@@ -1,0 +1,34 @@
+import json
+import numpy as np
+
+path = "D:\\Learning\\GraphRAG\\Codes\\GraphRAG-Benchmark-main\\results\\hipporag2\\Medical\\predictions_Medical.json"
+
+with open(path, "r", encoding="utf-8") as f:
+    data = json.load(f)
+
+lengths = []
+for item in data:
+    ctx_list = item.get("context", [])
+    joined = " ".join(ctx_list)
+    lengths.append(len(joined))
+
+lengths = np.array(lengths)
+
+stats = {
+    "count": len(lengths),
+    "min": int(lengths.min()),
+    "max": int(lengths.max()),
+    "mean": float(lengths.mean()),
+    "median": float(np.median(lengths)),
+    "std": float(lengths.std()),
+}
+
+print(stats)
+
+bins = [0, 500, 1000, 2000, 4000, 8000, 20000]
+hist = {}
+for i in range(len(bins)-1):
+    low, high = bins[i], bins[i+1]
+    hist[f"{low}-{high}"] = int(((lengths >= low) & (lengths < high)).sum())
+
+print(hist)

@@ -1,0 +1,11 @@
+datasets==3.1.0
+Evaluation==0.0.2
+langchain==0.2.17
+langchain_openai==0.1.25
+langchain_ollama
+numpy
+pydantic==2.10.6
+ragas==0.2.7
+rouge_score==0.1.2
+json5
+json_repair
