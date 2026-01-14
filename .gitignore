@@ -1,2 +1,9 @@
 # Ignore only the local virtual environment
-.venv/
+.venv/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.DS_Store
+*.log
+results/
