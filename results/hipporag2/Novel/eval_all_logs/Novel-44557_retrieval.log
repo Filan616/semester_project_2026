@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/Evaluation/retrieval_eval.py", line 315, in <module>
+    asyncio.run(main(args))
+  File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/nest_asyncio.py", line 30, in run
+    return loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/nest_asyncio.py", line 98, in run_until_complete
+    return f.result()
+           ^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/futures.py", line 203, in result
+    raise self._exception.with_traceback(self._exception_tb)
+  File "/usr/lib/python3.12/asyncio/tasks.py", line 314, in __step_run_and_handle_result
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/Evaluation/retrieval_eval.py", line 131, in main
+    raise ValueError("LLM_API_KEY environment variable is not set")
+ValueError: LLM_API_KEY environment variable is not set

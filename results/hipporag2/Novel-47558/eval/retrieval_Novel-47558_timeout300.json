@@ -1,0 +1,18 @@
+{
+  "Fact Retrieval": {
+    "context_relevancy": 0.8061224489795918,
+    "evidence_recall": 0.8163265306122449
+  },
+  "Complex Reasoning": {
+    "context_relevancy": 0.6857142857142857,
+    "evidence_recall": 0.7819047619047619
+  },
+  "Contextual Summarize": {
+    "context_relevancy": 0.5921052631578947,
+    "evidence_recall": 0.7482456140350876
+  },
+  "Creative Generation": {
+    "context_relevancy": 0.6,
+    "evidence_recall": 0.47619047619047616
+  }
+}

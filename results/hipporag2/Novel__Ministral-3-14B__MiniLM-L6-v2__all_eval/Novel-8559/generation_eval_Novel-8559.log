@@ -1,0 +1,187 @@
+/home/liley/conda_envs/hipporag_env/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/Evaluation/generation_eval.py:172: LangChainDeprecationWarning: The class `HuggingFaceBgeEmbeddings` was deprecated in LangChain 0.2.2 and will be removed in 1.0. An updated version of the class exists in the `langchain-huggingface package and should be used instead. To use it run `pip install -U `langchain-huggingface` and import as `from `langchain_huggingface import HuggingFaceEmbeddings``.
+  embedding = HuggingFaceBgeEmbeddings(model_name=args.embedding_model)
+Loading evaluation data from /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/results/hipporag2/Novel-8559/predictions_Novel-8559.json...
+
+==================================================
+Evaluating question type: Fact Retrieval
+==================================================
+
+Starting evaluation of 70 samples...
+✅ Completed sample 1/70 - 1.4%
+✅ Completed sample 2/70 - 2.9%
+✅ Completed sample 3/70 - 4.3%
+✅ Completed sample 4/70 - 5.7%
+✅ Completed sample 5/70 - 7.1%
+✅ Completed sample 6/70 - 8.6%
+✅ Completed sample 7/70 - 10.0%
+✅ Completed sample 8/70 - 11.4%
+✅ Completed sample 9/70 - 12.9%
+✅ Completed sample 10/70 - 14.3%
+✅ Completed sample 11/70 - 15.7%
+✅ Completed sample 12/70 - 17.1%
+✅ Completed sample 13/70 - 18.6%
+✅ Completed sample 14/70 - 20.0%
+✅ Completed sample 15/70 - 21.4%
+✅ Completed sample 16/70 - 22.9%
+✅ Completed sample 17/70 - 24.3%
+✅ Completed sample 18/70 - 25.7%
+✅ Completed sample 19/70 - 27.1%
+✅ Completed sample 20/70 - 28.6%
+✅ Completed sample 21/70 - 30.0%
+✅ Completed sample 22/70 - 31.4%
+✅ Completed sample 23/70 - 32.9%
+✅ Completed sample 24/70 - 34.3%
+✅ Completed sample 25/70 - 35.7%
+✅ Completed sample 26/70 - 37.1%
+✅ Completed sample 27/70 - 38.6%
+✅ Completed sample 28/70 - 40.0%
+✅ Completed sample 29/70 - 41.4%
+✅ Completed sample 30/70 - 42.9%
+✅ Completed sample 31/70 - 44.3%
+✅ Completed sample 32/70 - 45.7%
+✅ Completed sample 33/70 - 47.1%
+✅ Completed sample 34/70 - 48.6%
+✅ Completed sample 35/70 - 50.0%
+✅ Completed sample 36/70 - 51.4%
+✅ Completed sample 37/70 - 52.9%
+✅ Completed sample 38/70 - 54.3%
+✅ Completed sample 39/70 - 55.7%
+✅ Completed sample 40/70 - 57.1%
+✅ Completed sample 41/70 - 58.6%
+✅ Completed sample 42/70 - 60.0%
+✅ Completed sample 43/70 - 61.4%
+✅ Completed sample 44/70 - 62.9%
+✅ Completed sample 45/70 - 64.3%
+✅ Completed sample 46/70 - 65.7%
+✅ Completed sample 47/70 - 67.1%
+✅ Completed sample 48/70 - 68.6%
+✅ Completed sample 49/70 - 70.0%
+✅ Completed sample 50/70 - 71.4%
+✅ Completed sample 51/70 - 72.9%
+✅ Completed sample 52/70 - 74.3%
+✅ Completed sample 53/70 - 75.7%
+✅ Completed sample 54/70 - 77.1%
+✅ Completed sample 55/70 - 78.6%
+✅ Completed sample 56/70 - 80.0%
+✅ Completed sample 57/70 - 81.4%
+✅ Completed sample 58/70 - 82.9%
+✅ Completed sample 59/70 - 84.3%
+✅ Completed sample 60/70 - 85.7%
+✅ Completed sample 61/70 - 87.1%
+✅ Completed sample 62/70 - 88.6%
+✅ Completed sample 63/70 - 90.0%
+✅ Completed sample 64/70 - 91.4%
+✅ Completed sample 65/70 - 92.9%
+✅ Completed sample 66/70 - 94.3%
+✅ Completed sample 67/70 - 95.7%
+✅ Completed sample 68/70 - 97.1%
+✅ Completed sample 69/70 - 98.6%
+✅ Completed sample 70/70 - 100.0%
+
+Results for Fact Retrieval:
+  rouge_score: 0.0524
+  answer_correctness: 0.4046
+
+==================================================
+Evaluating question type: Complex Reasoning
+==================================================
+
+Starting evaluation of 50 samples...
+✅ Completed sample 1/50 - 2.0%
+✅ Completed sample 2/50 - 4.0%
+✅ Completed sample 3/50 - 6.0%
+✅ Completed sample 4/50 - 8.0%
+✅ Completed sample 5/50 - 10.0%
+✅ Completed sample 6/50 - 12.0%
+✅ Completed sample 7/50 - 14.0%
+✅ Completed sample 8/50 - 16.0%
+✅ Completed sample 9/50 - 18.0%
+✅ Completed sample 10/50 - 20.0%
+✅ Completed sample 11/50 - 22.0%
+✅ Completed sample 12/50 - 24.0%
+✅ Completed sample 13/50 - 26.0%
+✅ Completed sample 14/50 - 28.0%
+✅ Completed sample 15/50 - 30.0%
+✅ Completed sample 16/50 - 32.0%
+✅ Completed sample 17/50 - 34.0%
+✅ Completed sample 18/50 - 36.0%
+✅ Completed sample 19/50 - 38.0%
+✅ Completed sample 20/50 - 40.0%
+✅ Completed sample 21/50 - 42.0%
+✅ Completed sample 22/50 - 44.0%
+✅ Completed sample 23/50 - 46.0%
+✅ Completed sample 24/50 - 48.0%
+✅ Completed sample 25/50 - 50.0%
+✅ Completed sample 26/50 - 52.0%
+✅ Completed sample 27/50 - 54.0%
+✅ Completed sample 28/50 - 56.0%
+✅ Completed sample 29/50 - 58.0%
+✅ Completed sample 30/50 - 60.0%
+✅ Completed sample 31/50 - 62.0%
+✅ Completed sample 32/50 - 64.0%
+✅ Completed sample 33/50 - 66.0%
+✅ Completed sample 34/50 - 68.0%
+✅ Completed sample 35/50 - 70.0%
+✅ Completed sample 36/50 - 72.0%
+✅ Completed sample 37/50 - 74.0%
+✅ Completed sample 38/50 - 76.0%
+✅ Completed sample 39/50 - 78.0%
+✅ Completed sample 40/50 - 80.0%
+✅ Completed sample 41/50 - 82.0%
+✅ Completed sample 42/50 - 84.0%
+✅ Completed sample 43/50 - 86.0%
+✅ Completed sample 44/50 - 88.0%
+✅ Completed sample 45/50 - 90.0%
+✅ Completed sample 46/50 - 92.0%
+✅ Completed sample 47/50 - 94.0%
+✅ Completed sample 48/50 - 96.0%
+✅ Completed sample 49/50 - 98.0%
+✅ Completed sample 50/50 - 100.0%
+
+Results for Complex Reasoning:
+  rouge_score: 0.0337
+  answer_correctness: 0.4837
+
+==================================================
+Evaluating question type: Contextual Summarize
+==================================================
+
+Starting evaluation of 14 samples...
+✅ Completed sample 1/14 - 7.1%
+✅ Completed sample 2/14 - 14.3%
+✅ Completed sample 3/14 - 21.4%
+✅ Completed sample 4/14 - 28.6%
+✅ Completed sample 5/14 - 35.7%
+✅ Completed sample 6/14 - 42.9%
+✅ Completed sample 7/14 - 50.0%
+✅ Completed sample 8/14 - 57.1%
+✅ Completed sample 9/14 - 64.3%
+✅ Completed sample 10/14 - 71.4%
+✅ Completed sample 11/14 - 78.6%
+✅ Completed sample 12/14 - 85.7%
+✅ Completed sample 13/14 - 92.9%
+✅ Completed sample 14/14 - 100.0%
+
+Results for Contextual Summarize:
+  answer_correctness: 0.4982
+  coverage_score: 0.0214
+
+==================================================
+Evaluating question type: Creative Generation
+==================================================
+
+Starting evaluation of 3 samples...
+✅ Completed sample 1/3 - 33.3%
+✅ Completed sample 2/3 - 66.7%
+✅ Completed sample 3/3 - 100.0%
+
+Results for Creative Generation:
+  answer_correctness: 0.3481
+  coverage_score: 0.0000
+  faithfulness: 0.5000
+
+Saving results to /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/results/hipporag2/Novel__Ministral-3-14B__MiniLM-L6-v2__all_eval/Novel-8559/eval_generation_Novel-8559.json...
+
+Evaluation complete.

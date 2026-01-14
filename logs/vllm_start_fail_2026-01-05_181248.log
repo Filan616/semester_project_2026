@@ -1,0 +1,839 @@
+DEBUG 01-05 18:12:52 [plugins/__init__.py:35] No plugins for group vllm.platform_plugins found.
+DEBUG 01-05 18:12:52 [platforms/__init__.py:36] Checking if TPU platform is available.
+DEBUG 01-05 18:12:52 [platforms/__init__.py:55] TPU platform is not available because: No module named 'libtpu'
+DEBUG 01-05 18:12:52 [platforms/__init__.py:61] Checking if CUDA platform is available.
+DEBUG 01-05 18:12:52 [platforms/__init__.py:84] Confirmed CUDA platform is available.
+DEBUG 01-05 18:12:52 [platforms/__init__.py:112] Checking if ROCm platform is available.
+DEBUG 01-05 18:12:52 [platforms/__init__.py:126] ROCm platform is not available because: No module named 'amdsmi'
+DEBUG 01-05 18:12:52 [platforms/__init__.py:133] Checking if XPU platform is available.
+DEBUG 01-05 18:12:52 [platforms/__init__.py:153] XPU platform is not available because: No module named 'intel_extension_for_pytorch'
+DEBUG 01-05 18:12:52 [platforms/__init__.py:160] Checking if CPU platform is available.
+DEBUG 01-05 18:12:52 [platforms/__init__.py:61] Checking if CUDA platform is available.
+DEBUG 01-05 18:12:52 [platforms/__init__.py:84] Confirmed CUDA platform is available.
+DEBUG 01-05 18:12:52 [platforms/__init__.py:225] Automatically detected platform cuda.
+/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+DEBUG 01-05 18:12:55 [entrypoints/utils.py:175] Setting VLLM_WORKER_MULTIPROC_METHOD to 'spawn'
+DEBUG 01-05 18:12:55 [plugins/__init__.py:43] Available plugins for group vllm.general_plugins:
+DEBUG 01-05 18:12:55 [plugins/__init__.py:45] - lora_filesystem_resolver -> vllm.plugins.lora_resolvers.filesystem_resolver:register_filesystem_resolver
+DEBUG 01-05 18:12:55 [plugins/__init__.py:48] All plugins in this group will be loaded. Set `VLLM_PLUGINS` to control which plugins to load.
+[0;36m(APIServer pid=185786)[0;0m INFO 01-05 18:12:55 [entrypoints/openai/api_server.py:1351] vLLM API server version 0.13.0
+[0;36m(APIServer pid=185786)[0;0m INFO 01-05 18:12:55 [entrypoints/utils.py:253] non-default args: {'host': '0.0.0.0', 'port': 8001, 'model': 'mistralai/Ministral-3-14B-Instruct-2512-BF16', 'dtype': 'bfloat16', 'max_model_len': 3072, 'gpu_memory_utilization': 0.6, 'max_num_seqs': 2}
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86] Initialized config PretrainedConfig {
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]   "architectures": [
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "PixtralForConditionalGeneration"
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]   ],
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]   "dtype": "bfloat16",
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]   "image_token_index": 10,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]   "multimodal_projector_bias": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]   "projector_hidden_act": "gelu",
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]   "spatial_merge_size": 2,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]   "text_config": {
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "_name_or_path": "",
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "add_cross_attention": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "architectures": [
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "MistralForCausalLM"
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     ],
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "bad_words_ids": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "begin_suppress_tokens": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "bos_token_id": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "chunk_size_feed_forward": 0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "cross_attention_hidden_size": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "decoder_start_token_id": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "diversity_penalty": 0.0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "do_sample": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "dtype": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "early_stopping": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "encoder_no_repeat_ngram_size": 0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "eos_token_id": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "exponential_decay_length_penalty": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "finetuning_task": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "forced_bos_token_id": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "forced_eos_token_id": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "head_dim": 128,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "hidden_act": "silu",
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "hidden_size": 5120,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "id2label": {
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "0": "LABEL_0",
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "1": "LABEL_1"
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     },
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "intermediate_size": 16384,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "is_decoder": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "is_encoder_decoder": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "kv_lora_rank": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "label2id": {
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "LABEL_0": 0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "LABEL_1": 1
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     },
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "length_penalty": 1.0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "llama_4_scaling": {
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "beta": 0.1,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "original_max_position_embeddings": 16384
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     },
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "max_length": 20,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "max_position_embeddings": 262144,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "max_seq_len": 262144,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "min_length": 0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "model_type": "",
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "no_repeat_ngram_size": 0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "num_attention_heads": 32,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "num_beam_groups": 1,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "num_beams": 1,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "num_hidden_layers": 40,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "num_key_value_heads": 8,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "num_return_sequences": 1,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "output_attentions": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "output_hidden_states": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "output_scores": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "pad_token_id": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "prefix": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "problem_type": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "pruned_heads": {},
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "q_lora_rank": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "qk_nope_head_dim": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "qk_rope_head_dim": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "remove_invalid_values": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "repetition_penalty": 1.0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "return_dict": true,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "return_dict_in_generate": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "rms_norm_eps": 1e-05,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "rope_parameters": {
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "apply_yarn_scaling": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "beta_fast": 32,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "beta_slow": 1,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "factor": 16,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "mscale_all_dim": 1,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "original_max_position_embeddings": 16384,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "rope_theta": 1000000000.0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "rope_type": "yarn"
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     },
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "sep_token_id": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "suppress_tokens": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "task_specific_params": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "temperature": 1.0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "tf_legacy_loss": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "tie_encoder_decoder": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "tie_word_embeddings": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "tokenizer_class": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "top_k": 50,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "top_p": 1.0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "torchscript": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "typical_p": 1.0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "use_bfloat16": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "v_head_dim": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "vocab_size": 131072,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "yarn": {}
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]   },
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]   "transformers_version": "4.57.3",
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]   "vision_config": {
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "_name_or_path": "",
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "adapter_bias": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "add_cross_attention": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "add_pre_mm_projector_layer_norm": true,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "architectures": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "bad_words_ids": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "begin_suppress_tokens": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "bos_token_id": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "chunk_size_feed_forward": 0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "cross_attention_hidden_size": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "decoder_start_token_id": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "diversity_penalty": 0.0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "do_sample": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "dtype": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "early_stopping": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "encoder_no_repeat_ngram_size": 0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "eos_token_id": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "exponential_decay_length_penalty": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "finetuning_task": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "forced_bos_token_id": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "forced_eos_token_id": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "hidden_size": 1024,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "id2label": {
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "0": "LABEL_0",
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "1": "LABEL_1"
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     },
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "image_break_token_id": 12,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "image_end_token_id": 13,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "image_size": 1540,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "image_token_id": 10,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "intermediate_size": 4096,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "is_decoder": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "is_encoder_decoder": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "label2id": {
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "LABEL_0": 0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]       "LABEL_1": 1
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     },
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "length_penalty": 1.0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "max_image_size": 1540,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "max_length": 20,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "min_length": 0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "mm_projector_id": "patch_merge",
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "model_type": "",
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "no_repeat_ngram_size": 0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "num_attention_heads": 16,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "num_beam_groups": 1,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "num_beams": 1,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "num_channels": 3,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "num_hidden_layers": 24,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "num_return_sequences": 1,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "output_attentions": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "output_hidden_states": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "output_scores": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "pad_token_id": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "patch_size": 14,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "prefix": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "problem_type": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "pruned_heads": {},
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "remove_invalid_values": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "repetition_penalty": 1.0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "return_dict": true,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "return_dict_in_generate": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "rope_theta": 10000.0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "sep_token_id": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "spatial_merge_size": 2,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "suppress_tokens": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "task_specific_params": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "temperature": 1.0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "tf_legacy_loss": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "tie_encoder_decoder": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "tie_word_embeddings": true,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "tokenizer_class": null,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "top_k": 50,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "top_p": 1.0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "torchscript": false,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "typical_p": 1.0,
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]     "use_bfloat16": false
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]   },
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86]   "vision_feature_layer": -1
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86] }
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:55 [transformers_utils/configs/mistral.py:86] 
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:56 [model_executor/models/registry.py:686] Loaded model info for class vllm.model_executor.models.pixtral.PixtralForConditionalGeneration from cache
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:56 [logging_utils/log_time.py:29] Registry inspect model class: Elapsed time 0.0014728 secs
+[0;36m(APIServer pid=185786)[0;0m INFO 01-05 18:12:56 [config/model.py:514] Resolved architecture: PixtralForConditionalGeneration
+[0;36m(APIServer pid=185786)[0;0m INFO 01-05 18:12:56 [config/model.py:1661] Using max model len 3072
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:56 [config/model.py:1718] Generative models support chunked prefill.
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:56 [config/model.py:1770] Generative models support prefix caching.
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:56 [engine/arg_utils.py:1860] Enabling chunked prefill by default
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:56 [engine/arg_utils.py:1890] Enabling prefix caching by default
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:56 [engine/arg_utils.py:1968] Defaulting max_num_batched_tokens to 2048 for OPENAI_API_SERVER usage context.
+[0;36m(APIServer pid=185786)[0;0m INFO 01-05 18:12:56 [config/scheduler.py:230] Chunked prefill is enabled with max_num_batched_tokens=2048.
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:56 [plugins/__init__.py:35] No plugins for group vllm.stat_logger_plugins found.
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:56 [tokenizers/registry.py:63] Loading MistralTokenizer for tokenizer_mode='mistral'
+[0;36m(APIServer pid=185786)[0;0m [2026-01-05 18:12:56] INFO tekken.py:195: Non special vocabulary size is 130072 with 1000 special tokens.
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:57 [utils/flashinfer.py:45] flashinfer-cubin package was not found
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:57 [utils/import_utils.py:85] Loading module triton_kernels from /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/third_party/triton_kernels/__init__.py.
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:12:57 [plugins/io_processors/__init__.py:33] No IOProcessor plugins requested by the model
+DEBUG 01-05 18:13:01 [plugins/__init__.py:35] No plugins for group vllm.platform_plugins found.
+DEBUG 01-05 18:13:01 [platforms/__init__.py:36] Checking if TPU platform is available.
+DEBUG 01-05 18:13:01 [platforms/__init__.py:55] TPU platform is not available because: No module named 'libtpu'
+DEBUG 01-05 18:13:01 [platforms/__init__.py:61] Checking if CUDA platform is available.
+DEBUG 01-05 18:13:01 [platforms/__init__.py:84] Confirmed CUDA platform is available.
+DEBUG 01-05 18:13:01 [platforms/__init__.py:112] Checking if ROCm platform is available.
+DEBUG 01-05 18:13:01 [platforms/__init__.py:126] ROCm platform is not available because: No module named 'amdsmi'
+DEBUG 01-05 18:13:01 [platforms/__init__.py:133] Checking if XPU platform is available.
+DEBUG 01-05 18:13:01 [platforms/__init__.py:153] XPU platform is not available because: No module named 'intel_extension_for_pytorch'
+DEBUG 01-05 18:13:01 [platforms/__init__.py:160] Checking if CPU platform is available.
+DEBUG 01-05 18:13:01 [platforms/__init__.py:61] Checking if CUDA platform is available.
+DEBUG 01-05 18:13:01 [platforms/__init__.py:84] Confirmed CUDA platform is available.
+DEBUG 01-05 18:13:01 [platforms/__init__.py:225] Automatically detected platform cuda.
+/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:03 [v1/engine/core.py:803] Waiting for init message from front-end.
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:03 [v1/engine/core.py:814] Received init message: EngineHandshakeMetadata(addresses=EngineZmqAddresses(inputs=['ipc:///tmp/0a09780c-d4c6-4a9f-8602-b7e4663ccad9'], outputs=['ipc:///tmp/f3ead164-8114-46f9-acf9-b4dbc586eb5c'], coordinator_input=None, coordinator_output=None, frontend_stats_publish_address=None), parallel_config={'data_parallel_master_ip': '127.0.0.1', 'data_parallel_master_port': 0, '_data_parallel_master_port_list': [], 'data_parallel_size': 1}, parallel_config_hash=None)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:03 [v1/engine/core.py:623] Has DP Coordinator: False, stats publish address: None
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:13:03 [v1/engine/utils.py:1063] HELLO from local core engine process 0.
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:03 [plugins/__init__.py:43] Available plugins for group vllm.general_plugins:
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:03 [plugins/__init__.py:45] - lora_filesystem_resolver -> vllm.plugins.lora_resolvers.filesystem_resolver:register_filesystem_resolver
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:03 [plugins/__init__.py:48] All plugins in this group will be loaded. Set `VLLM_PLUGINS` to control which plugins to load.
+[0;36m(EngineCore_DP0 pid=185995)[0;0m INFO 01-05 18:13:03 [v1/engine/core.py:93] Initializing a V1 LLM engine (v0.13.0) with config: model='mistralai/Ministral-3-14B-Instruct-2512-BF16', speculative_config=None, tokenizer='mistralai/Ministral-3-14B-Instruct-2512-BF16', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=3072, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False), seed=0, served_model_name=mistralai/Ministral-3-14B-Instruct-2512-BF16, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'splitting_ops': ['vllm::unified_attention', 'vllm::unified_attention_with_output', 'vllm::unified_mla_attention', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::kda_attention', 'vllm::sparse_attn_indexer'], 'compile_mm_encoder': False, 'compile_sizes': [], 'compile_ranges_split_points': [2048], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'eliminate_noops': True, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 4, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False}, 'local_cache_dir': None}
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:03 [utils/flashinfer.py:45] flashinfer-cubin package was not found
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:03 [utils/import_utils.py:85] Loading module triton_kernels from /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/third_party/triton_kernels/__init__.py.
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:03 [tokenizers/registry.py:63] Loading MistralTokenizer for tokenizer_mode='mistral'
+[0;36m(EngineCore_DP0 pid=185995)[0;0m [2026-01-05 18:13:04] INFO tekken.py:195: Non special vocabulary size is 130072 with 1000 special tokens.
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:05 [distributed/parallel_state.py:1161] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.17.20.152:42449 backend=nccl
+[0;36m(EngineCore_DP0 pid=185995)[0;0m INFO 01-05 18:13:05 [distributed/parallel_state.py:1203] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.17.20.152:42449 backend=nccl
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:05 [distributed/parallel_state.py:1247] Detected 1 nodes in the distributed environment
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[0;36m(EngineCore_DP0 pid=185995)[0;0m INFO 01-05 18:13:05 [distributed/parallel_state.py:1411] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank 0
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:05 [compilation/decorators.py:194] Inferred dynamic dimensions for forward method of <class 'vllm.model_executor.models.deepseek_v2.DeepseekV2Model'>: ['input_ids', 'positions', 'intermediate_tensors', 'inputs_embeds']
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:05 [compilation/decorators.py:194] Inferred dynamic dimensions for forward method of <class 'vllm.model_executor.models.llama.LlamaModel'>: ['input_ids', 'positions', 'intermediate_tensors', 'inputs_embeds']
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:05 [v1/sample/ops/topk_topp_sampler.py:53] FlashInfer top-p/top-k sampling is available but disabled by default. Set VLLM_USE_FLASHINFER_SAMPLER=1 to opt in after verifying accuracy for your workloads.
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:05 [v1/sample/logits_processor/__init__.py:63] No logitsprocs plugins installed (group vllm.logits_processors).
+[0;36m(EngineCore_DP0 pid=185995)[0;0m INFO 01-05 18:13:05 [v1/worker/gpu_model_runner.py:3562] Starting to load model mistralai/Ministral-3-14B-Instruct-2512-BF16...
+[0;36m(EngineCore_DP0 pid=185995)[0;0m /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/tvm_ffi/_optional_torch_c_dlpack.py:174: UserWarning: Failed to JIT torch c dlpack extension, EnvTensorAllocator will not be enabled.
+[0;36m(EngineCore_DP0 pid=185995)[0;0m We recommend installing via `pip install torch-c-dlpack-ext`
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   warnings.warn(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:06 [platforms/cuda.py:333] Some attention backends are not valid for cuda with AttentionSelectorConfig(head_size=128, dtype=torch.bfloat16, kv_cache_dtype=auto, block_size=None, use_mla=False, has_sink=False, use_sparse=False, use_mm_prefix=False, attn_type=decoder). Reasons: {}.
+[0;36m(EngineCore_DP0 pid=185995)[0;0m INFO 01-05 18:13:06 [platforms/cuda.py:351] Using FLASH_ATTN attention backend out of potential backends: ('FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION')
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:06 [compilation/backends.py:61] Using InductorStandaloneAdaptor
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:06 [config/compilation.py:1026] enabled custom ops: Counter()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:06 [config/compilation.py:1027] disabled custom ops: Counter({'rms_norm': 81, 'column_parallel_linear': 80, 'row_parallel_linear': 80, 'silu_and_mul': 40, 'vocab_parallel_embedding': 1, 'rotary_embedding': 1, 'apply_rotary_emb': 1, 'parallel_lm_head': 1, 'logits_processor': 1})
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:06 [config/compilation.py:1026] enabled custom ops: Counter()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:06 [config/compilation.py:1027] disabled custom ops: Counter({'rms_norm': 131, 'column_parallel_linear': 80, 'row_parallel_linear': 80, 'silu_and_mul': 40, 'vocab_parallel_embedding': 1, 'rotary_embedding': 1, 'apply_rotary_emb': 1, 'parallel_lm_head': 1, 'logits_processor': 1, 'conv2d': 1})
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:06 [model_executor/model_loader/base_loader.py:53] Loading weights on cuda ...
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:06 [model_executor/model_loader/weight_utils.py:466] Using model weights format ['consolidated*.safetensors', '*.pt']
+[0;36m(EngineCore_DP0 pid=185995)[0;0m INFO 01-05 18:13:07 [model_executor/model_loader/weight_utils.py:527] No consolidated.safetensors.index.json found in remote.
+[0;36m(EngineCore_DP0 pid=185995)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:10 [model_executor/models/utils.py:220] Loaded weight lm_head.weight with shape torch.Size([131072, 5120])
+[0;36m(EngineCore_DP0 pid=185995)[0;0m Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:04<00:00,  4.04s/it]
+[0;36m(EngineCore_DP0 pid=185995)[0;0m Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:04<00:00,  4.04s/it]
+[0;36m(EngineCore_DP0 pid=185995)[0;0m 
+[0;36m(EngineCore_DP0 pid=185995)[0;0m INFO 01-05 18:13:11 [model_executor/model_loader/default_loader.py:308] Loading weights took 4.32 seconds
+[0;36m(EngineCore_DP0 pid=185995)[0;0m INFO 01-05 18:13:11 [v1/worker/gpu_model_runner.py:3659] Model loading took 26.0381 GiB memory and 5.205491 seconds
+[0;36m(EngineCore_DP0 pid=185995)[0;0m INFO 01-05 18:13:12 [v1/worker/gpu_model_runner.py:4446] Encoder cache will be initialized with a budget of 3025 tokens, and profiled with 1 image items of the maximum feature size.
+[0;36m(EngineCore_DP0 pid=185995)[0;0m WARNING 01-05 18:13:12 [multimodal/processing.py:1153] PixtralProcessorAdapter did not return `BatchFeature`. Make sure to match the behaviour of `ProcessorMixin` when implementing custom processors.
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:12 [compilation/decorators.py:453] Start compiling function <code object forward at 0x2997f2b0, file "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/model_executor/models/llama.py", line 412>
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:13:13 [v1/engine/utils.py:950] Waiting for 1 local, 0 remote core engine proc(s) to start.
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:594] Traced files (to be considered for compilation cache):
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:594] /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_dynamo/polyfills/__init__.py
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:594] /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_dynamo/polyfills/builtins.py
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:594] /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_dynamo/polyfills/itertools.py
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:594] /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/nn/modules/container.py
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:594] /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/attention/layer.py
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:594] /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/distributed/parallel_state.py
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:594] /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/model_executor/custom_op.py
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:594] /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/model_executor/layers/activation.py
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:594] /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/model_executor/layers/layernorm.py
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:594] /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/model_executor/layers/linear.py
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:594] /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/model_executor/layers/rotary_embedding/base.py
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:594] /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/model_executor/layers/rotary_embedding/common.py
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:594] /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/model_executor/layers/utils.py
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:594] /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/model_executor/models/llama.py
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:594] /home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/platforms/interface.py
+[0;36m(EngineCore_DP0 pid=185995)[0;0m INFO 01-05 18:13:16 [compilation/backends.py:643] Using cache directory: /home/liley/.cache/vllm/torch_compile_cache/c801c0b55a/rank_0_0/backbone for vLLM's torch.compile
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:655] torch.compile cache factors: env=43995dcb21fe9f551f1e4961dd5d695ab308d294b2e5caf703df68cf6bf898ec cfg=1f3f69d1ac comp=8a430fa0ca code=292844b9ad705745ef9de817c5c609b38c37695483b3aff3c11825fc5b9530ab dir=/home/liley/.cache/vllm/torch_compile_cache/c801c0b55a/rank_0_0/backbone
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666] Compile env factors (raw):
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666] {'CMAKE_BUILD_TYPE': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'CUDA_HOME': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'K_SCALE_CONSTANT': 200,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'NVCC_THREADS': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'Q_SCALE_CONSTANT': 200,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'RAY_EXPERIMENTAL_NOSET_ASCEND_RT_VISIBLE_DEVICES': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'RAY_EXPERIMENTAL_NOSET_CUDA_VISIBLE_DEVICES': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'RAY_EXPERIMENTAL_NOSET_HABANA_VISIBLE_MODULES': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'RAY_EXPERIMENTAL_NOSET_HIP_VISIBLE_DEVICES': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'RAY_EXPERIMENTAL_NOSET_NEURON_RT_VISIBLE_CORES': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'RAY_EXPERIMENTAL_NOSET_ONEAPI_DEVICE_SELECTOR': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'RAY_EXPERIMENTAL_NOSET_RBLN_RT_VISIBLE_DEVICES': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'RAY_EXPERIMENTAL_NOSET_ROCR_VISIBLE_DEVICES': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'RAY_EXPERIMENTAL_NOSET_TPU_VISIBLE_CHIPS': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VERBOSE': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ALL2ALL_BACKEND': 'allgather_reducescatter',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ALLOW_CHUNKED_LOCAL_ATTN_WITH_HYBRID_KV_CACHE': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ALLOW_INSECURE_SERIALIZATION': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ALLOW_LONG_MAX_MODEL_LEN': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ALLOW_RUNTIME_LORA_UPDATING': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ALLREDUCE_USE_SYMM_MEM': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_API_KEY': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ATTENTION_BACKEND': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_COMPILE_CACHE_SAVE_FORMAT': 'binary',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_COMPUTE_NANS_IN_LOGITS': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_CONFIGURE_LOGGING': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_CONFIG_ROOT': '/home/liley/.config/vllm',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_CUDART_SO_PATH': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_CUSTOM_SCOPES_FOR_PROFILING': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_DBO_COMM_SMS': 20,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_DEBUG_WORKSPACE': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_DEEPEPLL_NVFP4_DISPATCH': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_DEEPEP_BUFFER_SIZE_MB': 1024,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_DEEPEP_HIGH_THROUGHPUT_FORCE_INTRA_NODE': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_DEEPEP_LOW_LATENCY_USE_MNNVL': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_DEEP_GEMM_WARMUP': 'relax',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_DISABLED_KERNELS': (),
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_DISABLE_COMPILE_CACHE': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_DISABLE_FLASHINFER_PREFILL': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_DISABLE_PYNCCL': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_DISABLE_SHARED_EXPERTS_STREAM': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_DOCKER_BUILD_CONTEXT': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_DP_RANK': 0,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_DP_RANK_LOCAL': 0,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_DP_SIZE': 1,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ENABLE_CUDAGRAPH_GC': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ENABLE_FUSED_MOE_ACTIVATION_CHUNKING': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ENABLE_INDUCTOR_COORDINATE_DESCENT_TUNING': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ENABLE_INDUCTOR_MAX_AUTOTUNE': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ENABLE_MOE_DP_CHUNK': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ENABLE_RESPONSES_API_STORE': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_FLASHINFER_ALLREDUCE_FUSION_THRESHOLDS_MB': (),
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_FLASHINFER_DISABLE_Q_QUANTIZATION': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_FLASHINFER_MOE_BACKEND': 'latency',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_FLASHINFER_WORKSPACE_BUFFER_SIZE': 413138944,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_FLASH_ATTN_MAX_NUM_SPLITS_FOR_CUDA_GRAPH': 32,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_FLASH_ATTN_VERSION': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_FLOAT32_MATMUL_PRECISION': 'ieee',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_FORCE_AOT_LOAD': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_FUSED_MOE_CHUNK_SIZE': 16384,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_GC_DEBUG': '',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_GPT_OSS_HARMONY_SYSTEM_INSTRUCTIONS': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_GPT_OSS_SYSTEM_TOOL_MCP_LABELS': (),
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_HAS_FLASHINFER_CUBIN': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_KV_CACHE_LAYOUT': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_KV_EVENTS_USE_INT_BLOCK_HASHES': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_LOG_BATCHSIZE_INTERVAL': -1.0,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_LOOPBACK_IP': '',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_LORA_RESOLVER_CACHE_DIR': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_MAIN_CUDA_VERSION': '12.9',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_MARLIN_INPUT_DTYPE': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_MARLIN_USE_ATOMIC_ADD': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_MAX_TOKENS_PER_EXPERT_FP4_MOE': 163840,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_MLA_DISABLE': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_MOE_DP_CHUNK_SIZE': 256,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_MOE_ROUTING_SIMULATION_STRATEGY': '',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_MOE_USE_DEEP_GEMM': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_MOONCAKE_ABORT_REQUEST_TIMEOUT': 480,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_MOONCAKE_BOOTSTRAP_PORT': 8998,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_MQ_MAX_CHUNK_BYTES_MB': 16,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_MSGPACK_ZERO_COPY_THRESHOLD': 256,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_MXFP4_USE_MARLIN': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_NCCL_INCLUDE_PATH': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_NCCL_SO_PATH': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_NIXL_ABORT_REQUEST_TIMEOUT': 480,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_NIXL_SIDE_CHANNEL_HOST': 'localhost',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_NIXL_SIDE_CHANNEL_PORT': 5600,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_NVFP4_GEMM_BACKEND': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_NVTX_SCOPES_FOR_PROFILING': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_OBJECT_STORAGE_SHM_BUFFER_NAME': 'VLLM_OBJECT_STORAGE_SHM_BUFFER',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_PATTERN_MATCH_DEBUG': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_PLUGINS': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_PP_LAYER_PARTITION': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_PROCESS_NAME_PREFIX': 'VLLM',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_PROFILER_DELAY_ITERS': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_PROFILER_MAX_ITERS': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_RAY_BUNDLE_INDICES': '',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_RAY_DP_PACK_STRATEGY': 'strict',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_RAY_PER_WORKER_GPUS': 1.0,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_CUSTOM_PAGED_ATTN': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_FP8_MFMA_PAGE_ATTN': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_FP8_PADDING': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_MOE_PADDING': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_QUICK_REDUCE_CAST_BF16_TO_FP16': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_QUICK_REDUCE_MAX_SIZE_BYTES_MB': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_QUICK_REDUCE_QUANTIZATION': 'NONE',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_SLEEP_MEM_CHUNK_SIZE': 256,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_USE_AITER': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_USE_AITER_FP4_ASM_GEMM': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_USE_AITER_FP8BMM': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_USE_AITER_FUSION_SHARED_EXPERTS': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_USE_AITER_LINEAR': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_USE_AITER_MHA': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_USE_AITER_MLA': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_USE_AITER_MOE': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_USE_AITER_PAGED_ATTN': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_USE_AITER_RMSNORM': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_USE_AITER_TRITON_GEMM': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_USE_AITER_TRITON_ROPE': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_USE_AITER_UNIFIED_ATTENTION': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_ROCM_USE_SKINNY_GEMM': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_RPC_TIMEOUT': 10000,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_SHARED_EXPERTS_STREAM_TOKEN_THRESHOLD': 256,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_SKIP_P2P_CHECK': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_SKIP_PRECOMPILED_VERSION_SUFFIX': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_TARGET_DEVICE': 'cuda',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_TEST_FORCE_FP8_MARLIN': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_TOOL_JSON_ERROR_AUTOMATIC_RETRY': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_TOOL_PARSE_REGEX_TIMEOUT_SECONDS': 1,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_TORCH_CUDA_PROFILE': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_TORCH_PROFILER_DIR': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_TORCH_PROFILER_DISABLE_ASYNC_LLM': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_TORCH_PROFILER_DUMP_CUDA_TIME_TOTAL': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_TORCH_PROFILER_RECORD_SHAPES': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_TORCH_PROFILER_USE_GZIP': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_TORCH_PROFILER_WITH_FLOPS': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_TORCH_PROFILER_WITH_PROFILE_MEMORY': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_TORCH_PROFILER_WITH_STACK': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_TPU_BUCKET_PADDING_GAP': 0,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_TPU_MOST_MODEL_LEN': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_TPU_USING_PATHWAYS': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_TRACE_FUNCTION': 0,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USAGE_SOURCE': 'production',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_AOT_COMPILE': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_BYTECODE_HOOK': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_CUDNN_PREFILL': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_DEEP_GEMM': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_DEEP_GEMM_E8M0': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_EXPERIMENTAL_PARSER_CONTEXT': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_FBGEMM': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_FLASHINFER_MOE_FP16': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_FLASHINFER_MOE_FP4': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_FLASHINFER_MOE_FP8': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_FLASHINFER_MOE_MXFP4_BF16': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_FLASHINFER_MOE_MXFP4_MXFP8': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_FLASHINFER_MOE_MXFP4_MXFP8_CUTLASS': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_FLASHINFER_SAMPLER': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_FUSED_MOE_GROUPED_TOPK': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_NCCL_SYMM_MEM': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_NVFP4_CT_EMULATIONS': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_PRECOMPILED': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_RAY_COMPILED_DAG_CHANNEL_TYPE': 'auto',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_RAY_COMPILED_DAG_OVERLAP_COMM': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_RAY_WRAPPED_PP_COMM': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_STANDALONE_COMPILE': True,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_TRITON_AWQ': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_TRTLLM_ATTENTION': None,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_TRTLLM_RAGGED_DEEPSEEK_PREFILL': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_USE_V2_MODEL_RUNNER': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_V1_USE_OUTLINES_CACHE': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_V1_USE_PREFILL_DECODE_ATTENTION': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_XGRAMMAR_CACHE_MB': 512,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_XLA_CACHE_PATH': '/home/liley/.cache/vllm/xla_cache',
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_XLA_CHECK_RECOMPILATION': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'VLLM_XLA_USE_SPMD': False,
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666]  'V_SCALE_CONSTANT': 100}
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:16 [compilation/backends.py:666] Vllm config hash: 1f3f69d1ac
+[0;36m(EngineCore_DP0 pid=185995)[0;0m INFO 01-05 18:13:16 [compilation/backends.py:703] Dynamo bytecode transform time: 4.10 s
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:17 [compilation/piecewise_backend.py:73] PiecewiseBackend: compile_ranges: [(1, 2048)]
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:17 [compilation/piecewise_backend.py:77] PiecewiseBackend: compile_sizes: []
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:21 [compilation/noop_elimination.py:105] Removed 0 no-op reshapes and slices
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:21 [compilation/vllm_inductor_pass.py:74] NoOpEliminationPass completed in 0.4 ms
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:21 [compilation/vllm_inductor_pass.py:74] PostCleanupPass completed in 0.2 ms
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:21 [compilation/fix_functionalization.py:177] De-functionalized 0 nodes, removed 0 nodes
+[0;36m(EngineCore_DP0 pid=185995)[0;0m DEBUG 01-05 18:13:21 [compilation/vllm_inductor_pass.py:74] FixFunctionalizationPass completed in 0.1 ms
+/tmp/tmp5nrhk9p6/cuda_utils.c:6:10: fatal error: Python.h: No such file or directory
+    6 | #include <Python.h>
+      |          ^~~~~~~~~~
+compilation terminated.
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866] EngineCore failed to start.
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866] Traceback (most recent call last):
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 857, in run_engine_core
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     engine_core = EngineCoreProc(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 637, in __init__
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     super().__init__(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 109, in __init__
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     num_gpu_blocks, num_cpu_blocks, kv_cache_config = self._initialize_kv_caches(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 240, in _initialize_kv_caches
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     available_gpu_memory = self.model_executor.determine_available_memory()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/executor/abstract.py", line 126, in determine_available_memory
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     return self.collective_rpc("determine_available_memory")
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/executor/uniproc_executor.py", line 75, in collective_rpc
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     result = run_method(self.driver_worker, method, args, kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/serial_utils.py", line 461, in run_method
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     return func(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]            ^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     return func(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]            ^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/worker/gpu_worker.py", line 340, in determine_available_memory
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     self.model_runner.profile_run()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py", line 4474, in profile_run
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     hidden_states, last_hidden_states = self._dummy_run(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]                                         ^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     return func(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]            ^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py", line 4198, in _dummy_run
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     outputs = self.model(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]               ^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/compilation/cuda_graph.py", line 220, in __call__
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     return self.runnable(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     return self._call_impl(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     return forward_call(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/model_executor/models/pixtral.py", line 494, in forward
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     hidden_states = self.language_model.model(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/compilation/decorators.py", line 526, in __call__
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     output = TorchCompileWithNoGuardsWrapper.__call__(self, *args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/compilation/wrapper.py", line 218, in __call__
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     return self._call_with_optional_nvtx_range(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/compilation/wrapper.py", line 109, in _call_with_optional_nvtx_range
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     return callable_fn(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 845, in compile_wrapper
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 990, in _compile_fx_inner
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     raise InductorError(e, currentframe()).with_traceback(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 974, in _compile_fx_inner
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     mb_compiled_graph = fx_codegen_and_compile(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]                         ^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1695, in fx_codegen_and_compile
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1505, in codegen_and_compile
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     compiled_module = graph.compile_to_module()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/graph.py", line 2319, in compile_to_module
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     return self._compile_to_module()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/graph.py", line 2325, in _compile_to_module
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     self.codegen_with_cpp_wrapper() if self.cpp_wrapper else self.codegen()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]                                                              ^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/graph.py", line 2260, in codegen
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     self._update_scheduler()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/env_override.py", line 363, in _update_scheduler_patched
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     self.scheduler = Scheduler(self.operations)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 2250, in __init__
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     self._init(nodes)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 2344, in _init
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     self.create_combo_kernel_nodes(num_ck_nodes=None)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 3645, in create_combo_kernel_nodes
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     if not self.speedup_by_combo_kernel(node_list):
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 5517, in speedup_by_combo_kernel
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     ms, path = self.benchmark_fused_nodes(node_list)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 3047, in benchmark_fused_nodes
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     return backend.benchmark_fused_nodes(nodes)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/codegen/cuda_combined_scheduling.py", line 141, in benchmark_fused_nodes
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     return self._triton_scheduling.benchmark_fused_nodes(nodes)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/codegen/triton.py", line 4778, in benchmark_fused_nodes
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     src_code = self.generate_kernel_code_from_nodes(nodes, benchmark_kernel=True)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/codegen/simd.py", line 2576, in generate_kernel_code_from_nodes
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     src_code = kernel.codegen_kernel()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]                ^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/codegen/triton.py", line 4173, in codegen_kernel
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     **self.inductor_meta_common(),
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/codegen/triton.py", line 3992, in inductor_meta_common
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     "backend_hash": torch.utils._triton.triton_hash_with_backend(),
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/utils/_triton.py", line 175, in triton_hash_with_backend
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     backend = triton_backend()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]               ^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/utils/_triton.py", line 167, in triton_backend
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     target = driver.active.get_current_target()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]              ^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/runtime/driver.py", line 28, in active
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     self._active = self.default
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]                    ^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/runtime/driver.py", line 22, in default
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     self._default = _create_driver()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]                     ^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/runtime/driver.py", line 10, in _create_driver
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     return active_drivers[0]()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]            ^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 719, in __init__
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     self.utils = CudaUtils()  # TODO: make static
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]                  ^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 63, in __init__
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     mod = compile_module_from_src(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]           ^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/runtime/build.py", line 89, in compile_module_from_src
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     so = _build(name, src_path, tmpdir, library_dirs or [], include_dirs or [], libraries or [], ccflags or [])
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/runtime/build.py", line 51, in _build
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     subprocess.check_call(cc_cmd, stdout=subprocess.DEVNULL)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]   File "/usr/lib/python3.12/subprocess.py", line 413, in check_call
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866]     raise CalledProcessError(retcode, cmd)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m ERROR 01-05 18:13:21 [v1/engine/core.py:866] torch._inductor.exc.InductorError: CalledProcessError: Command '['/usr/bin/gcc', '/tmp/tmp5nrhk9p6/cuda_utils.c', '-O3', '-shared', '-fPIC', '-Wno-psabi', '-o', '/tmp/tmp5nrhk9p6/cuda_utils.cpython-312-x86_64-linux-gnu.so', '-lcuda', '-L/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/backends/nvidia/lib', '-L/lib/x86_64-linux-gnu', '-I/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/backends/nvidia/include', '-I/tmp/tmp5nrhk9p6', '-I/usr/include/python3.12']' returned non-zero exit status 1.
+[0;36m(EngineCore_DP0 pid=185995)[0;0m Process EngineCore_DP0:
+[0;36m(EngineCore_DP0 pid=185995)[0;0m Traceback (most recent call last):
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     self.run()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     self._target(*self._args, **self._kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 870, in run_engine_core
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     raise e
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 857, in run_engine_core
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     engine_core = EngineCoreProc(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 637, in __init__
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     super().__init__(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 109, in __init__
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     num_gpu_blocks, num_cpu_blocks, kv_cache_config = self._initialize_kv_caches(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 240, in _initialize_kv_caches
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     available_gpu_memory = self.model_executor.determine_available_memory()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/executor/abstract.py", line 126, in determine_available_memory
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     return self.collective_rpc("determine_available_memory")
+[0;36m(EngineCore_DP0 pid=185995)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/executor/uniproc_executor.py", line 75, in collective_rpc
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     result = run_method(self.driver_worker, method, args, kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/serial_utils.py", line 461, in run_method
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     return func(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m            ^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     return func(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m            ^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/worker/gpu_worker.py", line 340, in determine_available_memory
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     self.model_runner.profile_run()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py", line 4474, in profile_run
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     hidden_states, last_hidden_states = self._dummy_run(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m                                         ^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     return func(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m            ^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py", line 4198, in _dummy_run
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     outputs = self.model(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m               ^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/compilation/cuda_graph.py", line 220, in __call__
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     return self.runnable(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     return self._call_impl(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     return forward_call(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/model_executor/models/pixtral.py", line 494, in forward
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     hidden_states = self.language_model.model(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/compilation/decorators.py", line 526, in __call__
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     output = TorchCompileWithNoGuardsWrapper.__call__(self, *args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/compilation/wrapper.py", line 218, in __call__
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     return self._call_with_optional_nvtx_range(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/compilation/wrapper.py", line 109, in _call_with_optional_nvtx_range
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     return callable_fn(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 845, in compile_wrapper
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 990, in _compile_fx_inner
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     raise InductorError(e, currentframe()).with_traceback(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 974, in _compile_fx_inner
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     mb_compiled_graph = fx_codegen_and_compile(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m                         ^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1695, in fx_codegen_and_compile
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1505, in codegen_and_compile
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     compiled_module = graph.compile_to_module()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/graph.py", line 2319, in compile_to_module
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     return self._compile_to_module()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/graph.py", line 2325, in _compile_to_module
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     self.codegen_with_cpp_wrapper() if self.cpp_wrapper else self.codegen()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m                                                              ^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/graph.py", line 2260, in codegen
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     self._update_scheduler()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/env_override.py", line 363, in _update_scheduler_patched
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     self.scheduler = Scheduler(self.operations)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 2250, in __init__
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     self._init(nodes)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 2344, in _init
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     self.create_combo_kernel_nodes(num_ck_nodes=None)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 3645, in create_combo_kernel_nodes
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     if not self.speedup_by_combo_kernel(node_list):
+[0;36m(EngineCore_DP0 pid=185995)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 5517, in speedup_by_combo_kernel
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     ms, path = self.benchmark_fused_nodes(node_list)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/scheduler.py", line 3047, in benchmark_fused_nodes
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     return backend.benchmark_fused_nodes(nodes)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/codegen/cuda_combined_scheduling.py", line 141, in benchmark_fused_nodes
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     return self._triton_scheduling.benchmark_fused_nodes(nodes)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/codegen/triton.py", line 4778, in benchmark_fused_nodes
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     src_code = self.generate_kernel_code_from_nodes(nodes, benchmark_kernel=True)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/codegen/simd.py", line 2576, in generate_kernel_code_from_nodes
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     src_code = kernel.codegen_kernel()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m                ^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/codegen/triton.py", line 4173, in codegen_kernel
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     **self.inductor_meta_common(),
+[0;36m(EngineCore_DP0 pid=185995)[0;0m       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/_inductor/codegen/triton.py", line 3992, in inductor_meta_common
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     "backend_hash": torch.utils._triton.triton_hash_with_backend(),
+[0;36m(EngineCore_DP0 pid=185995)[0;0m                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/utils/_triton.py", line 175, in triton_hash_with_backend
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     backend = triton_backend()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m               ^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/torch/utils/_triton.py", line 167, in triton_backend
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     target = driver.active.get_current_target()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m              ^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/runtime/driver.py", line 28, in active
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     self._active = self.default
+[0;36m(EngineCore_DP0 pid=185995)[0;0m                    ^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/runtime/driver.py", line 22, in default
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     self._default = _create_driver()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m                     ^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/runtime/driver.py", line 10, in _create_driver
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     return active_drivers[0]()
+[0;36m(EngineCore_DP0 pid=185995)[0;0m            ^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 719, in __init__
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     self.utils = CudaUtils()  # TODO: make static
+[0;36m(EngineCore_DP0 pid=185995)[0;0m                  ^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/backends/nvidia/driver.py", line 63, in __init__
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     mod = compile_module_from_src(
+[0;36m(EngineCore_DP0 pid=185995)[0;0m           ^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/runtime/build.py", line 89, in compile_module_from_src
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     so = _build(name, src_path, tmpdir, library_dirs or [], include_dirs or [], libraries or [], ccflags or [])
+[0;36m(EngineCore_DP0 pid=185995)[0;0m          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/runtime/build.py", line 51, in _build
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     subprocess.check_call(cc_cmd, stdout=subprocess.DEVNULL)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m   File "/usr/lib/python3.12/subprocess.py", line 413, in check_call
+[0;36m(EngineCore_DP0 pid=185995)[0;0m     raise CalledProcessError(retcode, cmd)
+[0;36m(EngineCore_DP0 pid=185995)[0;0m torch._inductor.exc.InductorError: CalledProcessError: Command '['/usr/bin/gcc', '/tmp/tmp5nrhk9p6/cuda_utils.c', '-O3', '-shared', '-fPIC', '-Wno-psabi', '-o', '/tmp/tmp5nrhk9p6/cuda_utils.cpython-312-x86_64-linux-gnu.so', '-lcuda', '-L/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/backends/nvidia/lib', '-L/lib/x86_64-linux-gnu', '-I/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/triton/backends/nvidia/include', '-I/tmp/tmp5nrhk9p6', '-I/usr/include/python3.12']' returned non-zero exit status 1.
+[rank0]:[W105 18:13:22.355216076 ProcessGroupNCCL.cpp:1524] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+[0;36m(APIServer pid=185786)[0;0m DEBUG 01-05 18:13:23 [v1/engine/utils.py:950] Waiting for 1 local, 0 remote core engine proc(s) to start.
+[0;36m(APIServer pid=185786)[0;0m Traceback (most recent call last):
+[0;36m(APIServer pid=185786)[0;0m   File "<frozen runpy>", line 198, in _run_module_as_main
+[0;36m(APIServer pid=185786)[0;0m   File "<frozen runpy>", line 88, in _run_code
+[0;36m(APIServer pid=185786)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/entrypoints/openai/api_server.py", line 1469, in <module>
+[0;36m(APIServer pid=185786)[0;0m     uvloop.run(run_server(args))
+[0;36m(APIServer pid=185786)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/uvloop/__init__.py", line 96, in run
+[0;36m(APIServer pid=185786)[0;0m     return __asyncio.run(
+[0;36m(APIServer pid=185786)[0;0m            ^^^^^^^^^^^^^^
+[0;36m(APIServer pid=185786)[0;0m   File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+[0;36m(APIServer pid=185786)[0;0m     return runner.run(main)
+[0;36m(APIServer pid=185786)[0;0m            ^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=185786)[0;0m   File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+[0;36m(APIServer pid=185786)[0;0m     return self._loop.run_until_complete(task)
+[0;36m(APIServer pid=185786)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=185786)[0;0m   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+[0;36m(APIServer pid=185786)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/uvloop/__init__.py", line 48, in wrapper
+[0;36m(APIServer pid=185786)[0;0m     return await main
+[0;36m(APIServer pid=185786)[0;0m            ^^^^^^^^^^
+[0;36m(APIServer pid=185786)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/entrypoints/openai/api_server.py", line 1398, in run_server
+[0;36m(APIServer pid=185786)[0;0m     await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+[0;36m(APIServer pid=185786)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/entrypoints/openai/api_server.py", line 1417, in run_server_worker
+[0;36m(APIServer pid=185786)[0;0m     async with build_async_engine_client(
+[0;36m(APIServer pid=185786)[0;0m   File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+[0;36m(APIServer pid=185786)[0;0m     return await anext(self.gen)
+[0;36m(APIServer pid=185786)[0;0m            ^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=185786)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/entrypoints/openai/api_server.py", line 172, in build_async_engine_client
+[0;36m(APIServer pid=185786)[0;0m     async with build_async_engine_client_from_engine_args(
+[0;36m(APIServer pid=185786)[0;0m   File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+[0;36m(APIServer pid=185786)[0;0m     return await anext(self.gen)
+[0;36m(APIServer pid=185786)[0;0m            ^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=185786)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/entrypoints/openai/api_server.py", line 213, in build_async_engine_client_from_engine_args
+[0;36m(APIServer pid=185786)[0;0m     async_llm = AsyncLLM.from_vllm_config(
+[0;36m(APIServer pid=185786)[0;0m                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=185786)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 215, in from_vllm_config
+[0;36m(APIServer pid=185786)[0;0m     return cls(
+[0;36m(APIServer pid=185786)[0;0m            ^^^^
+[0;36m(APIServer pid=185786)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 134, in __init__
+[0;36m(APIServer pid=185786)[0;0m     self.engine_core = EngineCoreClient.make_async_mp_client(
+[0;36m(APIServer pid=185786)[0;0m                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=185786)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 121, in make_async_mp_client
+[0;36m(APIServer pid=185786)[0;0m     return AsyncMPClient(*client_args)
+[0;36m(APIServer pid=185786)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=185786)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 820, in __init__
+[0;36m(APIServer pid=185786)[0;0m     super().__init__(
+[0;36m(APIServer pid=185786)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 477, in __init__
+[0;36m(APIServer pid=185786)[0;0m     with launch_core_engines(vllm_config, executor_class, log_stats) as (
+[0;36m(APIServer pid=185786)[0;0m   File "/usr/lib/python3.12/contextlib.py", line 144, in __exit__
+[0;36m(APIServer pid=185786)[0;0m     next(self.gen)
+[0;36m(APIServer pid=185786)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 903, in launch_core_engines
+[0;36m(APIServer pid=185786)[0;0m     wait_for_engine_startup(
+[0;36m(APIServer pid=185786)[0;0m   File "/home/liley/GraphRAG-Benchmark-main/GraphRAG-Benchmark-main/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 960, in wait_for_engine_startup
+[0;36m(APIServer pid=185786)[0;0m     raise RuntimeError(
+[0;36m(APIServer pid=185786)[0;0m RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}

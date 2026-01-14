@@ -154,17 +154,19 @@ async def main(args: argparse.Namespace):
         llm = ChatOpenAI(
             model=args.model,
             base_url=args.base_url,
-            api_key=SecretStr(api_key),
+            api_key=api_key,
+
             temperature=0.0,
             max_retries=3,
-            timeout=30,
-            model_kwargs={
-                "top_p": 1,
-                "seed": SEED,
-                "presence_penalty": 0,
-                "frequency_penalty": 0
-            }
+            timeout=300,
+
+            # moved from model_kwargs
+            top_p=1,
+            seed=SEED,
+            presence_penalty=0,
+            frequency_penalty=0,
         )
+
         
         # Initialize the embedding model
         embedding = HuggingFaceBgeEmbeddings(model_name=args.embedding_model)

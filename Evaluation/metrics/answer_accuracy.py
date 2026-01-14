@@ -150,7 +150,7 @@ async def compute_answer_correctness(
     ground_truth: str,
     llm: BaseLanguageModel,
     embeddings: Embeddings,
-    weights: List[float] = [0.75, 0.25],
+    weights: List[float] = [0.5, 0.5],
     beta: float = 1.0,
     callbacks: Callbacks = None
 ) -> float:
@@ -221,7 +221,9 @@ async def calculate_factuality(
     response = await llm.ainvoke(prompt, config={"callbacks": callbacks})
     
     try:
-        classification = ClassificationWithReason(**json.loads(response.content))
+        # classification = ClassificationWithReason(**json.loads(response.content))
+        structured_llm = llm.with_structured_output(ClassificationWithReason)
+        classification = await structured_llm.ainvoke(prompt)
         tp = len(classification.TP)
         fp = len(classification.FP)
         fn = len(classification.FN)

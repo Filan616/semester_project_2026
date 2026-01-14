@@ -1,0 +1,9 @@
+Metric,Mean,Median,P90
+#Nodes,2001,2032,2832
+#Edges,4736,4498,7286
+Avg. Degree,4.78,4.62,6.00
+Density,0.0029,0.0023,0.0059
+#Components,623,634,1000
+Largest Component,1318,1288,1938
+Clustering Coef.,0.71,0.72,0.75
+Isolated Nodes,596,612,943

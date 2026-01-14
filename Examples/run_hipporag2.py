@@ -83,9 +83,17 @@ def process_corpus(
     logging.info(f"📚 Processing corpus: {corpus_name}")
     
     # Prepare output directory
-    output_dir = f"./results/hipporag2/{corpus_name}"
+    # output_dir = f"./results/hipporag2/{corpus_name}"
+    # os.makedirs(output_dir, exist_ok=True)
+    # output_path = os.path.join(output_dir, f"predictions_{corpus_name}.json")
+    if corpus_name.lower() == "medical":
+        output_dir = base_dir
+    else:
+        output_dir = os.path.join(base_dir, corpus_name)
+
     os.makedirs(output_dir, exist_ok=True)
     output_path = os.path.join(output_dir, f"predictions_{corpus_name}.json")
+    logging.info(f"💾 Will save predictions to: {output_path}")
     
     # Initialize tokenizer for text splitting
     try:
@@ -128,7 +136,7 @@ def process_corpus(
         embedding_model_name=embed_model_path,
         force_index_from_scratch=True,
         force_openie_from_scratch=True,
-        rerank_dspy_file_path="/mnt/d/Learning/GraphRAG/Codes/HippoRAG-main/src/hipporag/prompts/dspy_prompts/filter_llama3.3-70B-Instruct.json",
+        rerank_dspy_file_path="/home/liley/HippoRAG-main/HippoRAG-main/src/hipporag/prompts/dspy_prompts/filter_llama3.3-70B-Instruct.json",
         retrieval_top_k=5,
         linking_top_k=5,
         max_qa_steps=3,
@@ -207,7 +215,7 @@ def main():
                         help="Use API or ollama for LLM")
     parser.add_argument("--model_name", default="gpt-4o-mini", 
                         help="LLM model identifier")
-    parser.add_argument("--embed_model_path", default="/home/xzs/data/model/contriever", 
+    parser.add_argument("--embed_model_path", default="sentence-transformers/all-MiniLM-L6-v2",
                         help="Path to embedding model directory")
     parser.add_argument("--sample", type=int, default=None, 
                         help="Number of questions to sample per corpus")
@@ -276,12 +284,10 @@ def main():
         logging.error(f"❌ Failed to load questions: {e}")
         return
     
-    # Process each corpus concurrently using asyncio + threads
-    async def _run_all():
-        tasks = []
-        for item in corpus_data:
-            tasks.append(asyncio.to_thread(
-                process_corpus,
+    # Process each corpus SEQUENTIALLY (no asyncio) to avoid SentenceTransformer meta-tensor issue
+    for item in corpus_data:
+        try:
+            process_corpus(
                 item["corpus_name"],
                 item["context"],
                 args.base_dir,
@@ -292,13 +298,8 @@ def main():
                 api_key,
                 grouped_questions,
                 args.sample,
-            ))
-        results = await asyncio.gather(*tasks, return_exceptions=True)
-        for r in results:
-            if isinstance(r, Exception):
-                logging.exception(f"❌ Task failed: {r}")
-
-    asyncio.run(_run_all())
-
+            )
+        except Exception as e:
+            logging.exception(f"❌ Failed corpus {item.get('corpus_name')}: {e}")
 if __name__ == "__main__":
     main()

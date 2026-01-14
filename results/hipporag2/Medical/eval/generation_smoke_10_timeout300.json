@@ -1,0 +1,19 @@
+{
+  "Fact Retrieval": {
+    "rouge_score": 0.11529786003470215,
+    "answer_correctness": 0.17006027667439588
+  },
+  "Complex Reasoning": {
+    "rouge_score": 0.05430438466604831,
+    "answer_correctness": 0.15610414456568314
+  },
+  "Contextual Summarize": {
+    "answer_correctness": 0.1487206997110658,
+    "coverage_score": 0.0
+  },
+  "Creative Generation": {
+    "answer_correctness": 0.1480856405996736,
+    "coverage_score": 0.04831932773109243,
+    "faithfulness": 0.4444444444444444
+  }
+}

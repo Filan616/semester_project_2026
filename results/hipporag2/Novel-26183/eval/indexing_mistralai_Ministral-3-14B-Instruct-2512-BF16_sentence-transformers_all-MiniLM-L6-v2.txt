@@ -1,0 +1,21 @@
+Average metrics for hipporag2:
+  num_nodes: 2476.0000
+  num_edges: 4932.0000
+  average_degree: 3.9838
+  density: 0.0016
+  num_components: 1105.0000
+  largest_component_size: 1305.0000
+  average_clustering_coefficient: 0.6665
+  diameter: inf
+  average_component_size: 37.0789
+  median_component_size: 2.0000
+  trimmed_mean_component_size: 2.8333
+  geometric_mean_component_size: 2.7053
+  harmonic_mean_component_size: 2.2301
+  num_components_excluding_isolated: 38.0000
+  num_components_above_average: 1.0000
+  num_nodes_excluding_isolated: 1409.0000
+  num_isolated_nodes: 1067.0000
+  num_nodes_degree_above_1: 1408.0000
+  num_nodes_degree_above_2: 1235.0000
+  num_nodes_degree_above_3: 746.0000

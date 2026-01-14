@@ -1,0 +1,14 @@
+{
+  "Fact Retrieval": {
+    "context_relevancy": 0.6413043478260869,
+    "evidence_recall": 0.7934782608695652
+  },
+  "Complex Reasoning": {
+    "context_relevancy": 0.7,
+    "evidence_recall": 0.8333333333333333
+  },
+  "Contextual Summarize": {
+    "context_relevancy": 0.7,
+    "evidence_recall": 0.8111111111111111
+  }
+}
